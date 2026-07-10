@@ -136,29 +136,14 @@ https://maps.google.com/maps?q=28.613939,77.209021
 
 ---
 
-### Fire Alert
+### Fire Alert, Gas Leakage Alert and SMS Notification
 
 <p align="center">
-<img src="images/fire-alert.png" width="700">
+<img src="images/project_setup.png" width="700">
 </p>
 
 ---
 
-### Gas Leakage Alert
-
-<p align="center">
-<img src="images/gas-alert.png" width="700">
-</p>
-
----
-
-### SMS Notification
-
-<p align="center">
-<img src="images/sms-alert.png" width="350">
-</p>
-
----
 
 ## 📂 Project Structure
 
