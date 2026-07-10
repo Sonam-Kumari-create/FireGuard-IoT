@@ -131,7 +131,7 @@ https://maps.google.com/maps?q=28.613939,77.209021
 ### Wokwi Simulation
 
 <p align="center">
-<img src="images/wokwi-simulation.png" width="700">
+<img src="images/semantic_diagram.png" width="700">
 </p>
 
 ---
