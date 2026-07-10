@@ -123,7 +123,7 @@ https://maps.google.com/maps?q=28.613939,77.209021
 ### Hardware Setup
 
 <p align="center">
-<img src="images/project-setup.jpg" width="700">
+<img src="images/Screenshot 2026-07-10 161645.png" width="700">
 </p>
 
 ---
